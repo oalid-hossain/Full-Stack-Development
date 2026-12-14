@@ -74,15 +74,15 @@ Full-Stack-Development/
 
 I will continuously update this repository as I learn new technologies, complete exercises, and build projects.
 
-|         Area        | Status      |
-
-| HTML                | In Progress |
-| CSS                 | Not Started |
-| JavaScript          | Not Started |
-| React.js            | Not Started |
-| Node.js             | Not Started |
-| Express.js          | Not Started |
-| Database            | Not Started |
+| Area | Status |
+|---|---|
+| HTML | In Progress |
+| CSS | Not Started |
+| JavaScript | Not Started |
+| React.js | Not Started |
+| Node.js | Not Started |
+| Express.js | Not Started |
+| Database | Not Started |
 | Full Stack Projects | Not Started |
 
 🚀 Projects
